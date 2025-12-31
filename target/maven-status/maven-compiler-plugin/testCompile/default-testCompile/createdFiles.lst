@@ -1,0 +1,9 @@
+testCases\TC001_AccountRegistrationTest.class
+pageObjects\LoginPage.class
+testCases\TC002_LoginPageTest.class
+pageObjects\BasePage.class
+utilities\ExtentReportManager.class
+pageObjects\HomePage.class
+pageObjects\MyAccountPage.class
+testBase\BaseClass.class
+pageObjects\AccountRegistrationPage.class

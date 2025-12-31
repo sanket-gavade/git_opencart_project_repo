@@ -1,0 +1,92 @@
+11:00:18.004 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+11:00:18.460 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:19)oggger - ***** Clicked on My Account Link *****
+11:00:19.945 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:21)oggger - ***** Clicked on My Register Link *****
+11:00:19.946 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:22)oggger - ***** Providing Customer Details *****
+11:00:22.138 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:34)oggger - ***** Validating Expected Message *****
+11:00:22.267 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Finsihed TC001_AccountRegistrationTest *****
+11:00:26.466 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+11:00:28.925 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:66)oggger - ***** Staring TC002_LoginTest ******
+11:00:42.839 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+11:00:43.118 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:19)oggger - ***** Clicked on My Account Link *****
+11:00:44.044 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:21)oggger - ***** Clicked on My Register Link *****
+11:00:44.044 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:22)oggger - ***** Providing Customer Details *****
+11:00:45.994 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:34)oggger - ***** Validating Expected Message *****
+11:00:46.024 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Finsihed TC001_AccountRegistrationTest *****
+11:00:57.043 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+11:00:59.804 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:66)oggger - ***** Staring TC002_LoginTest ******
+14:17:42.419 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+14:17:42.567 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:19)oggger - ***** Clicked on My Account Link *****
+14:17:43.677 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:21)oggger - ***** Clicked on My Register Link *****
+14:17:43.678 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:22)oggger - ***** Providing Customer Details *****
+14:17:47.618 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:34)oggger - ***** Validating Expected Message *****
+14:17:47.683 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Finsihed TC001_AccountRegistrationTest *****
+14:17:52.570 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+14:17:56.014 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:66)oggger - ***** Staring TC002_LoginTest ******
+14:18:11.864 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+14:18:12.167 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:19)oggger - ***** Clicked on My Account Link *****
+14:18:13.301 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:21)oggger - ***** Clicked on My Register Link *****
+14:18:13.302 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:22)oggger - ***** Providing Customer Details *****
+14:18:15.663 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:34)oggger - ***** Validating Expected Message *****
+14:18:15.695 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Finsihed TC001_AccountRegistrationTest *****
+14:18:25.281 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+14:18:27.796 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:66)oggger - ***** Staring TC002_LoginTest ******
+12:25:51.644 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+12:26:02.502 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:40)oggger - Test Failed...
+12:26:02.502 [main] DEBUG testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:41)oggger - Debug logs...
+12:26:05.834 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+12:27:09.486 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+12:27:19.590 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:40)oggger - Test Failed...
+12:27:19.590 [main] DEBUG testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:41)oggger - Debug logs...
+12:27:22.463 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+12:28:10.366 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+12:28:19.019 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:40)oggger - Test Failed...
+12:28:19.020 [main] DEBUG testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:41)oggger - Debug logs...
+12:28:22.023 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+12:34:26.555 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+12:34:26.706 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:19)oggger - ***** Clicked on My Account Link *****
+12:34:28.364 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:21)oggger - ***** Clicked on My Register Link *****
+12:34:28.365 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:22)oggger - ***** Providing Customer Details *****
+12:34:30.284 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:34)oggger - ***** Validating Expected Message *****
+12:34:30.326 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Finsihed TC001_AccountRegistrationTest *****
+12:34:40.436 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+12:34:42.796 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:66)oggger - ***** Staring TC002_LoginTest ******
+09:55:13.535 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+09:55:13.873 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:19)oggger - ***** Clicked on My Account Link *****
+09:55:14.652 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:21)oggger - ***** Clicked on My Register Link *****
+09:55:14.652 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:22)oggger - ***** Providing Customer Details *****
+09:55:16.956 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:34)oggger - ***** Validating Expected Message *****
+09:55:16.998 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Finsihed TC001_AccountRegistrationTest *****
+09:55:22.118 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+09:55:24.174 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:66)oggger - ***** Staring TC002_LoginTest ******
+10:29:24.642 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+10:29:24.883 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:19)oggger - ***** Clicked on My Account Link *****
+10:29:26.144 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:21)oggger - ***** Clicked on My Register Link *****
+10:29:26.145 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:22)oggger - ***** Providing Customer Details *****
+10:29:28.092 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:34)oggger - ***** Validating Expected Message *****
+10:29:28.153 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Finsihed TC001_AccountRegistrationTest *****
+10:29:40.505 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+10:29:42.662 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:66)oggger - ***** Staring TC002_LoginTest ******
+10:39:51.718 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+10:39:51.970 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:19)oggger - ***** Clicked on My Account Link *****
+10:39:53.288 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:21)oggger - ***** Clicked on My Register Link *****
+10:39:53.288 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:22)oggger - ***** Providing Customer Details *****
+10:39:55.687 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:34)oggger - ***** Validating Expected Message *****
+10:39:55.751 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Finsihed TC001_AccountRegistrationTest *****
+10:40:02.525 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+10:40:06.793 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:66)oggger - ***** Staring TC002_LoginTest ******
+10:43:42.242 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+10:43:42.438 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:19)oggger - ***** Clicked on My Account Link *****
+10:43:43.778 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:21)oggger - ***** Clicked on My Register Link *****
+10:43:43.778 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:22)oggger - ***** Providing Customer Details *****
+10:43:45.622 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:34)oggger - ***** Validating Expected Message *****
+10:43:45.698 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Finsihed TC001_AccountRegistrationTest *****
+10:43:50.130 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+10:43:52.619 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:66)oggger - ***** Staring TC002_LoginTest ******
+10:45:14.357 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:14)oggger - ***** Starting TC001_AccountRegistrationTest *****
+10:45:14.748 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:19)oggger - ***** Clicked on My Account Link *****
+10:45:15.562 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:21)oggger - ***** Clicked on My Register Link *****
+10:45:15.562 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:22)oggger - ***** Providing Customer Details *****
+10:45:19.004 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:34)oggger - ***** Validating Expected Message *****
+10:45:19.058 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_Account_Registration(TC001_AccountRegistrationTest.java:44)oggger - ***** Finsihed TC001_AccountRegistrationTest *****
+10:45:23.421 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:23)oggger - ***** Staring TC002_LoginTest ******
+10:45:25.911 [main] INFO  testCases.TC002_LoginPageTest.verfiy_Login(TC002_LoginPageTest.java:66)oggger - ***** Staring TC002_LoginTest ******
